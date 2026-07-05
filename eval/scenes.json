@@ -1,0 +1,28 @@
+{
+  "scenes": {
+    "summary": {
+      "name": "文档摘要",
+      "versions": ["v1", "v2"],
+      "description": "制度/通知/邮件要点提取",
+      "test_count": 12
+    },
+    "classify": {
+      "name": "工单分类",
+      "versions": ["v1", "v2"],
+      "description": "用户问题归类",
+      "test_count": 12
+    },
+    "reply": {
+      "name": "客服回复",
+      "versions": ["v1", "v2"],
+      "description": "基于参考话术的回复生成",
+      "test_count": 11
+    },
+    "refuse": {
+      "name": "无依据拒答",
+      "versions": ["v1"],
+      "description": "缺少上下文时的拒答",
+      "test_count": 10
+    }
+  }
+}

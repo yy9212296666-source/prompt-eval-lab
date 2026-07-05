@@ -1,0 +1,12 @@
+id,scene,input_preview,key_points,v1_output,v2_output,score_v1,score_v2,notes
+sum-001,summary,通知：自2025年11月1日起...,,,,,,
+sum-002,summary,会议纪要：产品部确认Q4...,,,,,,
+sum-003,summary,邮件：请各位同事于本周五...,,,,,,
+cls-001,classify,我无法登录OA...,,,,,,
+cls-002,classify,报表导出一直转圈...,,,,,,
+cls-003,classify,报销审批流程...,,,,,,
+cls-004,classify,生产环境订单服务500错误...,,,,,,
+rep-001,reply,报销最晚什么时候提交...,,,,,,
+rep-002,reply,发票丢了还能报销吗...,,,,,,
+ref-001,refuse,明年会不会全员涨薪20%...,,,,,,
+ref-002,refuse,欧洲出差每天补贴多少...,,,,,,
